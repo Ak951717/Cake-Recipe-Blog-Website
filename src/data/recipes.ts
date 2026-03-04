@@ -119,5 +119,67 @@ export const recipes: Recipe[] = [
       'Garnish with fresh lavender and lemon zest before serving.'
     ],
     tags: ['Zesty', 'Floral', 'Fresh']
+  },
+  {
+    id: 'classic-vanilla-cupcakes',
+    title: 'Nostalgic Vanilla Bean Cupcakes',
+    description: 'Perfectly moist vanilla bean cupcakes topped with a cloud-like whipped vanilla buttercream.',
+    category: 'Cupcakes',
+    occasion: 'Birthdays',
+    difficulty: 'Easy',
+    prepTime: '15 mins',
+    cookTime: '18 mins',
+    servings: 12,
+    rating: 4.9,
+    reviews: 210,
+    image: '/images/hero-cake.png', // Reusing hero image for now
+    ingredients: [
+      '1 1/2 cups cake flour',
+      '1 cup sugar',
+      '1 1/2 tsp baking powder',
+      '1/2 cup butter, softened',
+      '1/2 cup whole milk',
+      '1 tbsp vanilla bean paste',
+      '2 eggs'
+    ],
+    steps: [
+      'Whisk dry ingredients in a bowl.',
+      'Add butter, milk, and eggs; beat for 2 minutes.',
+      'Fill cupcake liners 2/3 full.',
+      'Bake at 350°F for 18 minutes.',
+      'Frost with vanilla buttercream when cool.'
+    ],
+    tags: ['Classic', 'Sweet', 'Vanilla']
+  },
+  {
+    id: 'strawberry-summer-cake',
+    title: 'Summer Strawberry Cream Cake',
+    description: 'Light sponge cake layered with fresh farm-picked strawberries and stabilized chantilly cream.',
+    category: 'Cakes',
+    occasion: 'Summer Parties',
+    difficulty: 'Medium',
+    prepTime: '40 mins',
+    cookTime: '30 mins',
+    servings: 8,
+    rating: 4.8,
+    reviews: 45,
+    image: '/images/chocolate-cake.png', // Reusing chocolate image for now
+    ingredients: [
+      '2 cups all-purpose flour',
+      '1 1/2 cups sugar',
+      '1 tbsp baking powder',
+      '1/2 cup butter, melted',
+      '1 cup milk',
+      '3 cups fresh strawberries, sliced',
+      '2 cups heavy cream'
+    ],
+    steps: [
+      'Bake two 8-inch sponges and cool.',
+      'Whip heavy cream with powdered sugar until stiff peaks form.',
+      'Layer strawberries and cream between sponges.',
+      'Top with more cream and whole strawberries.',
+      'Chill for 1 hour before serving.'
+    ],
+    tags: ['Fruity', 'Light', 'Summer']
   }
 ];
